@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    background: linear-gradient(pink, lightblue);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff1e4d;
+}
+
+#message{
+    margin-top:20px;
+    font-size:20px;
+    color:#333;
+}
